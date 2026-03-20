@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Podcasts</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastrar Novo Podcast</h1>
+        
+        <form id="formPodcast">
+            <div class="form-group">
+                <label for="produtor">Produtor:</label>
+                <input type="text" id="produtor" name="produtor" placeholder="Nome do produtor">
+            </div>
+
+            <div class="form-group">
+                <label for="nomeEpisodio">Nome do Episódio:</label>
+                <input type="text" id="nomeEpisodio" name="nomeEpisodio" placeholder="Obrigatório *">
+            </div>
+
+            <div class="form-group">
+                <label for="numeroEpisodio">Nº do Episódio:</label>
+                <input type="number" id="numeroEpisodio" name="numeroEpisodio" placeholder="Ex: 10">
+            </div>
+
+            <div class="form-group">
+                <label for="duracao">Duração:</label>
+                <input type="text" id="duracao" name="duracao" placeholder="Ex: 01:30:00">
+            </div>
+
+            <div class="form-group">
+                <label for="urlRepo">URL do Repositório:</label>
+                <input type="url" id="urlRepo" name="urlRepo" placeholder="https://github.com/...">
+            </div>
+
+            <button type="submit">Salvar Podcast</button>
+        </form>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
